@@ -17,7 +17,8 @@
 - Os ```cômodos``` terão ```dispositivos``` neles
 
 ### Controle de um condomínio
-- Um condomínio é uma ```propriedade``` que possui ```módulos```  ***públicos*** e ***privados***.
+- Um condomínio é uma ```propriedade```
+- O condomínio PAREI AQUI!!!!!!!!!! que possui ```módulos```  ***públicos*** e ***privados***.
 - ```usuários``` são ligados à esses ```módulos```.
 - ```módulos``` terão ```cômodos``` ou ```dispositivos``` dentro deles.
 - ```cômodos``` terão ```dispositivos``` dentro deles.
