@@ -13,7 +13,7 @@
 ### Controle de uma casa
 - Uma casa é uma ```propriedade```
 - A casa tem um ```módulo``` ***público*** com os ```cômodos``` *sala*, *cozinha* e etc.
-- A casa terá ```módulos``` ***privado*** para controlar ```cômodos``` que tenham acesso pelos mesmos ```usuários```
+- A casa terá ```módulos``` ***privado*** para controlar ```cômodos``` que tenham acesso por um conjunto *x* de ```usuários```
 - Os ```cômodos``` terão ```dispositivos``` neles
 
 ### Controle de um condomínio
