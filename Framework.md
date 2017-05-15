@@ -1,15 +1,25 @@
 # Modelagem framework
+## Estrutura
+- Um imóvel é uma ```propriedade``` que possui ```módulos``` ***públicos*** e ***privados***. 
+- ```usuários``` são ligados à esses ```módulos```
+- ```módulos``` terão ```cômodos``` ou ```dispositivos``` dentro deles
+- ```cômodos``` terão ```dispositivos``` dentro deles
+
 ## Aplicações
 - [Controle de uma casa](#controle-de-uma-casa)
 - [Controle de um condomínio](#controle-de-um-condomínio)
 - [Controle de um shopping](#controle-de-um-shopping)
 
 ### Controle de uma casa
-- Uma casa é uma ```propriedade``` que possui ```módulos``` ***públicos*** e ***privados***. 
-- ```usuários``` são ligados à esses ```módulos```.
-- ```módulos``` terão ```cômodos``` dentro deles.
-- ```cômodos``` terão ```dispositivos``` dentro deles.
+- Uma casa é uma ```propriedade```
+- A casa tem um ```módulo``` ***público*** com os ```cômodos``` *sala*, *cozinha* e etc.
+- A casa terá ```módulos``` ***privado*** para controlar ```cômodos``` que tenham acesso pelos mesmos ```usuários```
+- Os ```cômodos``` terão ```dispositivos``` neles
 
 ### Controle de um condomínio
+- Um condomínio é uma ```propriedade``` que possui ```módulos```  ***públicos*** e ***privados***.
+- ```usuários``` são ligados à esses ```módulos```.
+- ```módulos``` terão ```cômodos``` ou ```dispositivos``` dentro deles.
+- ```cômodos``` terão ```dispositivos``` dentro deles.
 
 ### Controle de um shopping
