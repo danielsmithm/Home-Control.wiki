@@ -5,6 +5,10 @@
 - [Controle de um shopping](#controle-de-um-shopping)
 
 ### Controle de uma casa
+- Uma casa é uma ```propriedade``` que possui ```módulos``` ***públicos*** e ***privados***. 
+- ```usuários``` são ligados à esses ```módulos```.
+- ```módulos``` terão ```cômodos``` dentro deles.
+- ```cômodos``` terão ```dispositivos``` dentro deles.
 
 ### Controle de um condomínio
 
