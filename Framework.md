@@ -32,17 +32,17 @@
 
 #### Comportamentos de Interruptores:
 
-- ```Verificar se está ligado.
-- ```Ligar/Desligar interruptor.
+- [Verificar se está ligado].
+- [Ligar/Desligar interruptor].
 
 #### Comportamentos de Sensores:
 
-- ```Verificar valor atual.
+- [Verificar valor atual].
 
 #### Comportamentos de Potenciometros:
 
-- ```Alterar valor.
-- ```Recuperar valor atual.
+- [Alterar valor].
+- [Recuperar valor atual].
 
 ### Controle de um shopping
 #### Imóvel
