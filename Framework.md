@@ -1,13 +1,11 @@
 # Modelagem framework
-## Estrutura
+## Diagrama
 ![diagrama de classes](https://github.com/danielsmithm/Home-Control/blob/diagrama_classes/Modelo%201.png)
-### Imóvel
-- Um imóvel é uma ```propriedade``` que possui ```módulos``` ***públicos*** e ***privados***. 
-- ```usuários``` são ligados à esses ```módulos```
-- ```módulos``` terão ```cômodos``` ou ```dispositivos``` dentro deles
-- ```cômodos``` terão ```dispositivos``` dentro deles
-### Monitoramento
-- Um ```monitor``` blá
+### Explicação
+- Um imóvel é uma ```propriedade``` que possui um ```component```
+- ```component``` pode ser um ```leaf``` ou ```módulo```, ```módulo``` pode ter outros ```módulos``` dentro dele
+- ```usuários``` são ligados à esses ```módulo```
+- ```leaf``` terão ```dispositivos```, ```embarcado``` e um ```monitor```
 
 ## Aplicações
 - [Controle de uma casa](#controle-de-uma-casa)
@@ -17,9 +15,11 @@
 ### Controle de uma casa
 #### Imóvel
 - Uma casa é uma ```propriedade```
-- A casa tem um ```módulo``` ***público*** com os ```cômodos``` *sala*, *cozinha* e etc.
-- A casa terá ```módulos``` ***privado*** para controlar ```cômodos``` que tenham acesso por um conjunto *x* de ```usuários```
-- Os ```cômodos``` terão ```dispositivos``` neles
+- A casa tem um ```módulo público``` *home*
+  - *home* terá os ```módulos privados``` *quarto de fulano*, *quarto de cicrano* e etc
+    - *quarto de fulano* terá o ```leaf``` *dispositivos quarto de fulano*
+  - *home* terá os ```leafs``` *sala*, *cozinha*, *jardim*
+
 
 ### Controle de um condomínio
 #### Imóvel
