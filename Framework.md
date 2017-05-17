@@ -1,5 +1,6 @@
 # Modelagem framework
 ## Estrutura
+![diagrama de classes](https://github.com/danielsmithm/Home-Control/blob/diagrama_classes/Modelo%201.png)
 ### Imóvel
 - Um imóvel é uma ```propriedade``` que possui ```módulos``` ***públicos*** e ***privados***. 
 - ```usuários``` são ligados à esses ```módulos```
