@@ -25,21 +25,21 @@
 - [Controle de um shopping](#controle-de-um-shopping)
 
 ### Controle de uma casa
-- Uma casa é uma ```propriedade``` *residência*
-- *residência* tem um ```módulo público``` *home*
-  - *home* terá os ```leafs``` *sala*, *cozinha*, *jardim*, *entrada* e etc
-  - *home* terá os ```módulos privados``` *quarto de fulano*, *quarto de cicrano* e etc
-    - *quarto de fulano* terá o ```leaf``` *dispositivos quarto de fulano*
+- Uma casa é uma ```propriedade``` ***residência***
+- ***residência*** tem um ```módulo público``` ***home***
+  - ***home*** terá os ```leafs``` ***sala***, ***cozinha***, ***jardim***, ***entrada*** e etc
+  - ***home*** terá os ```módulos privados``` ***quarto de fulano***, ***quarto de cicrano*** e etc
+    - ***quarto de fulano*** terá o ```leaf``` ***dispositivos quarto de fulano***
 
 ### Controle de um condomínio
-- Um condomínio é uma ```propriedade``` *propriedade_condomínio* 
-- *propriedade_condomínio* terá o ```módulo público``` *condomínio* 
-  - *condomínio* terá os ```leafs``` *jardim*, *piscina*, *sauna*, *entrada* e etc
-  - *condomínio* terá os ```módulos privados``` *prédio a*, *prédio b*, *prédio b* e etc
-    - *prédio a* terá os ```leafs``` *elevador*, *entrada*, *escada* e etc
-    - *prédio a* terá os ```módulos privados``` *andar 1*, *andar 2*, *andar 3*, *apt 101*, *apto 203* e etc
-      - *apto 101* terá os ```leafs``` *sala*, *cozinha*, *entrada* e etc
-      - *apto 101* terá os ``módulos privados``` *quarto de fulano*, *quarto de cicrano* e etc
-        - *quarto de fulano* terá o ```leaf``` *dispositivos quarto de fulano*
+- Um condomínio é uma ```propriedade``` ***propriedade_condomínio***
+- ***propriedade_condomínio*** terá o ```módulo público``` ***condomínio*** 
+  - ***condomínio*** terá os ```leafs``` ***jardim***, ***piscina***, ***sauna***, ***entrada*** e etc
+  - ***condomínio*** terá os ```módulos privados``` ***prédio a***, ***prédio b***, ***prédio b*** e etc
+    - ***prédio a*** terá os ```leafs``` ***elevador***, ***entrada***, ***escada*** e etc
+    - ***prédio a*** terá os ```módulos privados``` ***andar 1***, ***andar 2***, ***andar 3***, ***apt 101***, ***apto 203*** e etc
+      - ***apto 101*** terá os ```leafs``` ***sala***, ***cozinha***, ***entrada*** e etc
+      - ***apto 101*** terá os ``módulos privados``` ***quarto de fulano***, ***quarto de cicrano*** e etc
+        - ***quarto de fulano*** terá o ```leaf``` ***dispositivos quarto de fulano***
 
 ### Controle de um shopping
